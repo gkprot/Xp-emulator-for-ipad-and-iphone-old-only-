@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN"
+"http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+
+<plist version="1.0">
+<dict>
+
+<key>PayloadContent</key> <array> <dict>
+
+<key>FullScreen</key> <true/>
+
+<key>IsRemovable</key> <true/>
+
+<key>Label</key> <string>XP Emulator</string>
+
+<key>PayloadDescription</key> <string>Windows XP Emulator</string>
+
+<key>PayloadDisplayName</key> <string>XP Emulator</string>
+
+<key>PayloadIdentifier</key> <string>com.xp.webclip</string>
+
+<key>PayloadType</key> <string>com.apple.webClip.managed</string>
+
+<key>PayloadUUID</key> <string>3F1A2B4C-1111-2222-3333-444444444444</string>
+
+<key>PayloadVersion</key> <integer>1</integer>
+
+<key>URL</key> <string>https://lrusso.github.io/VirtualXP/VirtualXP.htm</string>
+
+</dict>
+</array>
+
+<key>PayloadDisplayName</key> <string>XP Emulator</string>
+
+<key>PayloadIdentifier</key> <string>com.xp.profile</string>
+
+<key>PayloadType</key> <string>Configuration</string>
+
+<key>PayloadUUID</key> <string>8A7B6C5D-5555-6666-7777-888888888888</string>
+
+<key>PayloadVersion</key> <integer>1</integer>
+
+</dict>
+</plist>
